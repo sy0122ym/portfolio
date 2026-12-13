@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>齋藤優美 ポートフォリオ</title>
+<meta name="description" content="販売促進・業務改善担当、生成AIを使いこなせるマーケター志望の齋藤優美のポートフォリオです。">
+<style>
+  :root{
+    --bg:#f4f8ff;
+    --card:#ffffff;
+    --text:#1c2b3a;
+    --sub:#54677a;
+    --blue:#2563eb;
+    --blue-dark:#1e40af;
+    --line:#d7e3f4;
+    --chip:#e8f0fe;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d1520;
+      --card:#16222f;
+      --text:#e8eef5;
+      --sub:#9db2c6;
+      --blue:#6ea8fe;
+      --blue-dark:#9cc2ff;
+      --line:#2a3d52;
+      --chip:#1d2f45;
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.75;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px 56px}
+  header{
+    background:linear-gradient(135deg,var(--blue),var(--blue-dark));
+    color:#fff;
+    border-radius:16px;
+    padding:32px 24px;
+    margin-bottom:28px;
+  }
+  header h1{font-size:1.7rem;letter-spacing:.06em;margin-bottom:6px}
+  header .role{font-size:.95rem;opacity:.92}
+  header .lead{margin-top:14px;font-size:.92rem;opacity:.95}
+  h2{
+    font-size:1.15rem;
+    color:var(--blue-dark);
+    border-left:5px solid var(--blue);
+    padding-left:10px;
+    margin:32px 0 16px;
+  }
+  @media (prefers-color-scheme: dark){ h2{color:var(--blue)} }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px;
+    margin-bottom:16px;
+  }
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{font-size:.92rem;color:var(--sub)}
+  .card a{color:var(--blue);font-weight:600;text-decoration:none}
+  .card a:hover{text-decoration:underline}
+  .num{
+    display:inline-block;
+    background:var(--blue);
+    color:#fff;
+    font-size:.75rem;
+    font-weight:700;
+    border-radius:999px;
+    padding:1px 10px;
+    margin-bottom:8px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    background:var(--chip);
+    color:var(--blue-dark);
+    border-radius:999px;
+    padding:5px 14px;
+    font-size:.85rem;
+    font-weight:600;
+  }
+  @media (prefers-color-scheme: dark){ .chip{color:var(--blue)} }
+  .contact{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px;
+    text-align:center;
+  }
+  .contact p{font-size:.92rem;color:var(--sub);margin-bottom:12px}
+  .btn{
+    display:inline-block;
+    background:var(--blue);
+    color:#fff !important;
+    border-radius:999px;
+    padding:10px 28px;
+    font-weight:700;
+    text-decoration:none;
+  }
+  footer{margin-top:36px;text-align:center;font-size:.8rem;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>齋藤 優美</h1>
+    <p class="role">販売促進・業務改善担当 ／ 生成AIを使いこなせるマーケター志望</p>
+    <p class="lead">現場の「めんどくさい」を、生成AIと自動化で楽にするのが仕事です。業務用Webアプリや自動化ツールを、企画から開発・運用まで一貫して手がけてきました。</p>
+  </header>
+
+  <h2>作品・実績</h2>
+
+  <div class="card">
+    <span class="num">01</span>
+    <h3>業務用ニュース収集・要約アプリ</h3>
+    <p>SlackやXから業務に必要な情報を自動収集し、AIが要約・整理。未対応の問い合わせ管理まで行えるWebアプリを企画・開発・運用しました。毎朝の情報確認と対応漏れチェックを効率化しています。</p>
+  </div>
+
+  <div class="card">
+    <span class="num">02</span>
+    <h3>AIマネージャーbot（Discord）</h3>
+    <p>チャットの内容からタスク候補を自動で拾い上げ、カレンダー連携、リマインド、メールの振り分けまで行う業務支援bot。2人チームの運営業務をまとめて支えています。</p>
+  </div>
+
+  <div class="card">
+    <span class="num">03</span>
+    <h3>活動費用計算（経理管理ツール）</h3>
+    <p>2人組VTuberユニット（匿名）の活動費用を管理するリアルタイム経理Webアプリ。支出の記録・精算・領収書の添付がスマホからでき、データはリアルタイムで共有されます。</p>
+  </div>
+
+  <div class="card">
+    <span class="num">04</span>
+    <h3>イツカウ（セールカレンダーアプリ）</h3>
+    <p>「いつ買うのがお得か」がひと目で分かる、セール情報をカレンダー表示するアプリ。プロトタイプを公開中です。<br>
+    <a href="https://sy0122ym.github.io/itsukau-prototype/" target="_blank" rel="noopener">プロトタイプを見る →</a></p>
+  </div>
+
+  <div class="card">
+    <span class="num">05</span>
+    <h3>毎日の問題集（学習アプリ）</h3>
+    <p>資格試験と英語の問題を毎日出題する学習アプリ。正答率に合わせて難易度や出題分野が変わる適応型で、間違えた問題は翌日に再出題されます。</p>
+  </div>
+
+  <div class="card">
+    <span class="num">06</span>
+    <h3>ココナラでの業務自動化代行</h3>
+    <p>「業務の『めんどくさい』を自動化します」と題して、スプレッドシート・Notion・Slackの設定代行や、GAS／Excelの自動化サービスを出品中です。<br>
+    <a href="https://coconala.com/services/4566948" target="_blank" rel="noopener">ココナラの出品ページを見る →</a></p>
+  </div>
+
+  <h2>スキル</h2>
+  <div class="card">
+    <div class="chips">
+      <span class="chip">生成AI活用（Claude / Gemini）</span>
+      <span class="chip">業務用Webアプリの企画・開発・運用</span>
+      <span class="chip">Google Apps Script</span>
+      <span class="chip">Python</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">Slack API連携</span>
+      <span class="chip">業務自動化・業務改善</span>
+      <span class="chip">販売促進・マーケティング実務</span>
+    </div>
+  </div>
+
+  <h2>お問い合わせ</h2>
+  <div class="contact">
+    <p>お仕事のご相談は、ココナラのページからお気軽にどうぞ。</p>
+    <a class="btn" href="https://coconala.com/services/4566948" target="_blank" rel="noopener">ココナラで相談する</a>
+  </div>
+
+  <footer>© 2026 齋藤優美</footer>
+
+</div>
+</body>
+</html>
